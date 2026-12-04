@@ -26,6 +26,7 @@ BUSINESS = {
         {"@type": "ContactPoint", "telephone": "+91-9694018427", "contactType": "customer service", "areaServed": "IN", "availableLanguage": ["Hindi", "English"]},
     ],
     "address": {"@type": "PostalAddress", "streetAddress": "Near Mandrela Mod, Shri Krishna Gaushala Area", "addressLocality": "Chirawa (Chidawa)", "addressRegion": "Rajasthan", "postalCode": "333026", "addressCountry": "IN"},
+    "hasMap": "https://www.google.com/maps/place/amit+misthan+bhandar+chirawa/data=!4m2!3m1!1s0x3913210b196b3aab:0xe7e829f66af048d1",
     "geo": {"@type": "GeoCoordinates", "latitude": 28.24, "longitude": 75.65},
     "foundingDate": "1951",
     "sameAs": [INSTAGRAM, JUSTDIAL],
@@ -94,7 +95,7 @@ def header(active):
     )
     return f"""  <div class="topbar">
     <div class="wrap">
-      <span><span lang="hi">राम राम सा! चिड़ावा, झुंझुनूं</span> &middot; Corporate &amp; bulk orders welcome</span>
+      <span><span lang="hi">राम राम सा!</span> <a href="new-year.html">New Year 2027: Sawamani, gift boxes &amp; wholesale. Book now &rarr;</a></span>
       <span class="topbar-links">
         <a data-call="1" href="tel:+916375635619">+91 63756 35619</a>
         <a data-call="2" href="tel:+919694018427">+91 96940 18427</a>
@@ -896,9 +897,9 @@ contact = head(
           <p><strong>Amit Misthan Bhandar</strong><br>Near Mandrela Mod, Shri Krishna Gaushala Area<br>Chirawa (Chidawa), Jhunjhunu, Rajasthan 333026<br><span lang="hi">मंड्रेला मोड़ के पास, श्री कृष्ण गौशाला क्षेत्र, चिड़ावा, झुंझुनूं (राजस्थान)</span></p>
           <p><strong>Open daily:</strong> 8:00 AM &ndash; 9:00 PM</p>
           <div class="map-wrap">
-            <iframe title="Map: Amit Misthan Bhandar, Chirawa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Shri+Krishna+Gaushala,+Chirawa,+Jhunjhunu,+Rajasthan+333026&amp;output=embed"></iframe>
+            <iframe title="Map: Amit Misthan Bhandar, Chirawa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?cid=16710652555691051217&amp;output=embed"></iframe>
           </div>
-          <p class="mt-2"><a class="btn btn--ghost btn--sm" href="https://www.google.com/maps/search/?api=1&amp;query=Amit+Misthan+Bhandar+Chirawa" target="_blank" rel="noopener">{ICON('pin')} Open in Google Maps</a></p>
+          <p class="mt-2"><a class="btn btn--ghost btn--sm" href="https://www.google.com/maps/place/amit+misthan+bhandar+chirawa/data=!4m2!3m1!1s0x3913210b196b3aab:0xe7e829f66af048d1" target="_blank" rel="noopener">{ICON('pin')} {BI('Get directions', 'रास्ता देखें')}</a></p>
         </div>
       </div>
     </section>
@@ -936,7 +937,7 @@ for old, new in [("order.html", "contact.html")]:
 <body><p>This page has moved to <a href="{new}">{new}</a>.</p></body></html>
 """)
 
-pages = [("", "1.0", "weekly"), ("corporate-gifting.html", "0.9", "weekly"), ("menu.html", "0.8", "weekly"), ("sawamani-prasad.html", "0.9", "weekly"), ("gallery.html", "0.6", "monthly"), ("contact.html", "0.7", "monthly"), ("about.html", "0.6", "monthly")]
+pages = [("", "1.0", "weekly"), ("corporate-gifting.html", "0.9", "weekly"), ("menu.html", "0.8", "weekly"), ("sawamani-prasad.html", "0.9", "weekly"), ("gallery.html", "0.6", "monthly"), ("new-year.html", "0.8", "weekly"), ("contact.html", "0.7", "monthly"), ("about.html", "0.6", "monthly")]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f"  <url><loc>{BASE}{p}</loc><lastmod>{TODAY}</lastmod><changefreq>{c}</changefreq><priority>{pr}</priority></url>\n" for p, pr, c in pages) + "</urlset>\n"
 write("sitemap.xml", sm)

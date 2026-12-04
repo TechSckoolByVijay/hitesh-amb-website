@@ -226,3 +226,67 @@ gallery = head(
   <dialog class="lightbox" aria-label="Photo viewer"><button class="lightbox-close" aria-label="Close">&times;</button><img alt=""></dialog>
 """ + FOOTER
 write("gallery.html", gallery)
+
+# ------------------------------------------------------------------ NEW YEAR (seasonal landing page for ads)
+ny = head(
+    "New Year 2027 Sweets: Sawamani, Corporate Gift Boxes & Wholesale | Amit Misthan Bhandar",
+    "New Year 2027 from Chidawa: Sawamani (51 kg prasad) for Khatu Shyam ji, Salasar & Jeen Mata, corporate gift boxes, and wholesale peda, laddu & namkeen for shops. Delivery across India. WhatsApp 63756 35619.",
+    "new-year.html",
+    [crumbs_ld(("Home", "index.html"), ("New Year 2027", "new-year.html"))],
+) + header("") + f"""
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-copy">
+          <span class="eyebrow">New Year 2027 &middot; नया साल</span>
+          <h1>Start the New Year with <em>Chidawa&rsquo;s sweets</em></h1>
+          {HL('चिड़ावा की मिठाई से नए साल की शुरुआत: सवामणी, गिफ़्ट बॉक्स और थोक ऑर्डर')}
+          <p class="lead">New Year is one of the busiest weeks at Khatu Shyam ji and Salasar Balaji, and the time companies thank their teams. Book early: our slots for the last week of December fill quickly.</p>
+          <div class="btn-row">
+            <a class="btn btn--wa" data-wa="राम राम जी! नए साल के लिए ऑर्डर करना है।" href="https://wa.me/916375635619">{ICON('wa')} {BI('WhatsApp to book', 'WhatsApp पर बुक करें')}</a>
+            <a class="btn btn--call" data-call="1" href="tel:+916375635619">{ICON('phone')} {BI('Call 63756 35619', 'अभी कॉल करें')}</a>
+          </div>
+          <p class="hero-note">Bulk and corporate orders: please book by <strong>24 December</strong> for delivery before 1 January.</p>
+        </div>
+        <div class="hero-visual">
+          <div class="main"><img src="images/sweets/chidawa-boondi-laddu.jpg" alt="Chidawa boondi laddu for New Year" width="930" height="1200" fetchpriority="high"></div>
+          <div class="float float--a"><img src="images/gallery/assorted-sweets-box.jpg" alt="New Year gift box" width="1280" height="964" loading="lazy"></div>
+          <div class="stamp"><span>Since</span><strong>1951</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">Choose what you need</span><h2>Three ways to celebrate</h2>{HL('आपके लिए क्या है?')}</div>
+        <div class="grid grid--3">
+          <div class="box-card"><h3>Sawamani for New Year{HS('नए साल की सवामणी')}</h3>
+            <p class="muted">51 kg of prasad in pure desi ghee for Khatu Shyam ji, Salasar Balaji or Jeen Mata. Also for jagrans and Shyam mandal kirtans.</p>
+            <ul><li>Boondi laddu, besan laddu or mawa peda</li><li>Pickup in Chidawa or delivery</li><li lang="hi">मंडल और जागरण के लिए भी</li></ul>
+            <a class="btn btn--gold btn--block" href="sawamani-prasad.html#book">{BI('Book Sawamani', 'सवामणी बुक करें')}</a></div>
+          <div class="box-card featured"><h3>Corporate New Year boxes{HS('कंपनी गिफ़्ट बॉक्स')}</h3>
+            <p class="muted">Thank your staff and clients with authentic Chidawa sweets and your company card inside.</p>
+            <ul><li>25 to 1,000+ boxes</li><li>Budgets from about ₹300 a box</li><li>Delivered anywhere in India</li></ul>
+            <a class="btn btn--call btn--block" href="corporate-gifting.html#quote">Get a corporate quote</a></div>
+          <div class="box-card"><h3>Wholesale for shops{HS('दुकानदारों के लिए थोक रेट')}</h3>
+            <p class="muted">Sweet shops, prasad shops and caterers on the Jaipur and Delhi routes: stock Chidawa&rsquo;s famous peda and laddu.</p>
+            <ul><li>Mawa peda, desi ghee laddu, namkeen</li><li>Regular supply on the Jaipur &amp; Delhi routes</li><li>Samples available</li></ul>
+            <a class="btn btn--wa btn--block" data-wa="राम राम जी! हम दुकानदार हैं, थोक रेट लिस्ट भेजिए। शहर: __" href="https://wa.me/916375635619">{BI('Ask wholesale rates', 'थोक रेट पूछें')}</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark cta-band">
+      <div class="wrap">
+        <h2>Book before the rush</h2>
+        {HL('भीड़ से पहले बुक करें। एक मैसेज काफ़ी है।')}
+        <div class="btn-row">
+          <a class="btn btn--wa" data-wa="राम राम जी! नए साल के लिए ऑर्डर करना है।" href="https://wa.me/916375635619">{ICON('wa')} WhatsApp 63756 35619</a>
+          <a class="btn btn--light" data-call="2" href="tel:+919694018427">{ICON('phone')} Call 96940 18427</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+""" + FOOTER
+write("new-year.html", ny)
