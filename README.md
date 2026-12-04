@@ -10,15 +10,17 @@ There is no build step. It is plain HTML, CSS and JavaScript.
 |---|---|
 | `index.html` | Home: hero, signature sweets, corporate band, owner section, FAQ |
 | `menu.html` | Full sweets menu (each item has an "Ask price" button that opens WhatsApp) |
+| `sawamani-prasad.html` | Sawamani (51 kg prasad) booking for Khatu Shyam ji, Salasar Balaji, Jeen Mata |
 | `corporate-gifting.html` | Landing page for ads: gift box tiers, corporate enquiry form, FAQ |
+| `gallery.html` | Photos (with lightbox), videos from `videos/`, Instagram link |
 | `about.html` | Story, promise, photo credits |
 | `contact.html` | WhatsApp / call cards, quick order form, map |
 | `404.html` | Not-found page |
-| `order.html`, `gallery.html` | Redirects from old URLs |
+| `order.html` | Redirect from old URL |
 
 ## Common edits
 - **Phone / WhatsApp numbers, Google Form link** → `js/site-config.js`
-- **Owner photo** → save as `images/owner/owner.jpg` (portrait, ~1000×1250). It appears automatically.
+- **Owner photo** → `images/owner/owner.jpg` (square, shown in a round frame). Currently Suresh Halwai.
 - **Product photos** → `images/sweets/` (keep the same file names to swap a photo; ~1200 px wide, < 300 KB)
 - **Colours / fonts** → variables at the top of `css/styles.css`
 

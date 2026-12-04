@@ -83,6 +83,21 @@
     if (img.complete && img.naturalWidth === 0) fb(); else img.onerror = fb;
   });
 
+  // Gallery lightbox
+  var box = document.querySelector("dialog.lightbox");
+  if (box && box.showModal) {
+    var bimg = box.querySelector("img");
+    document.querySelectorAll("a[data-lightbox]").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        bimg.src = a.getAttribute("href");
+        bimg.alt = (a.querySelector("img") || {}).alt || "";
+        box.showModal();
+      });
+    });
+    box.addEventListener("click", function () { box.close(); });
+  }
+
   // Footer year
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();
