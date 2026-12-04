@@ -493,3 +493,20 @@ p { margin: 0 0 1em; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- Hindi (Devanagari) touches ---------- */
+[lang="hi"] { font-family: "Noto Sans Devanagari", var(--sans); }
+.hi-line {
+  font-family: "Noto Sans Devanagari", var(--sans);
+  font-size: 1.15rem; font-weight: 600; color: var(--maroon);
+  margin: -2px 0 16px; line-height: 1.6;
+}
+.section--dark .hi-line, .corp-band .hi-line { color: var(--gold-soft); }
+.hi-sub {
+  display: block; font-family: "Noto Sans Devanagari", var(--sans);
+  font-size: 0.82em; font-weight: 500; color: var(--gold); margin-top: 3px; line-height: 1.5;
+}
+.bi { display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 1.2; text-align: left; }
+.bi small { font-family: "Noto Sans Devanagari", var(--sans); font-size: 0.8em; font-weight: 500; opacity: 0.92; margin-top: 2px; }
+.btn--block .bi { align-items: center; text-align: center; }
+.owner blockquote[lang="hi"] { font-family: "Noto Sans Devanagari", var(--serif); font-weight: 500; line-height: 1.75; }

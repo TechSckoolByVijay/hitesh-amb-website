@@ -27,8 +27,8 @@
   document.querySelectorAll("[data-wa], [data-wa-product]").forEach(function (a) {
     var product = a.getAttribute("data-wa-product");
     var msg = product
-      ? "Ram Ram ji! I'd like to order *" + product + "* from Amit Misthan Bhandar. Please share today's price and availability."
-      : a.getAttribute("data-wa") || "Ram Ram ji! I'd like to place an order with Amit Misthan Bhandar.";
+      ? "राम राम जी! मुझे *" + product + "* ऑर्डर करना है। कृपया आज का भाव बताइए।"
+      : a.getAttribute("data-wa") || "राम राम जी! मुझे मिठाई ऑर्डर करनी है।";
     a.href = waLink(msg);
     a.target = "_blank";
     a.rel = "noopener";
@@ -57,7 +57,7 @@
       e.preventDefault();
       if (!form.reportValidity()) return;
       var title = form.getAttribute("data-wa-form");
-      var lines = ["Ram Ram ji! *" + title + "*", ""];
+      var lines = ["राम राम जी! *" + title + "*", ""];
       var seen = {};
       Array.prototype.forEach.call(form.elements, function (el) {
         if (!el.name || seen[el.name]) return;
